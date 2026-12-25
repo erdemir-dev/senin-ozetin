@@ -1,120 +1,122 @@
-import os
-import json
-from dotenv import load_dotenv
-from google import genai
-from google.genai import types
-from pypdf import PdfReader
+from pathlib import Path
+from typing import Optional
+import sys
 
-# 1. API anahtarını ve istemciyi hazırla
-load_dotenv()
-client = genai.Client(api_key=os.getenv("GEMINI_API_KEY"))
+from pipeline import (
+    guvenli_dosya_adi,
+    istemci_olustur,
+    ozet_uret,
+    pdf_metin_cikar,
+    soru_uret,
+    sorulari_kaydet,
+)
 
-sistem_rolu = """
-Sen deneyimli Türk Silahlı Kuvvetleri muvazzaf astsubaylıktan subaylığa geçiş sınavını hazırlayan eğiticisin.
-Sana verilen kanun metnini analiz ederek Türk Silahlı Kuvvetleri muvazzaf astsubaylıktan subaylığa geçiş sınavına hazırlanan bir öğrenci için net, akıcı ve hatasız ders notları çıkarırsın.
-Metin dışından bilgi uydurma, sadece verilen belgeye sadık kal.
-"""
+GIRDI_KLASORU = Path("pdfler")
+CIKTI_KLASORU = Path("ozetler")
+SORU_KLASORU = Path("sorular")
+VARSAYILAN_PROFIL = "TSK Mevzuat / Statü Geçiş"
+OZET_SORU_SAYISI = 20
+JSON_SORU_SAYISI = 15
 
-modeller = ["gemini-3.5-flash-lite", "gemini-3.8-flash", "gemini-4-hydrogen"]
 
-girdi_klasoru = "pdfler"
-cikti_klasoru = "ozetler"
-soru_klasoru = "sorular"
-os.makedirs(cikti_klasoru, exist_ok=True)
-os.makedirs(soru_klasoru, exist_ok=True)
+def _mevcut_soru_dosyasi(pdf_adi: str, soru_klasoru: Path) -> Optional[Path]:
+    """Yeni ({ad}_soru.json) veya eski ({ad}.pdf_soru.json) formatta dosya var mı kontrol eder."""
+    yeni_yol = soru_klasoru / guvenli_dosya_adi(pdf_adi, "_soru.json")
+    eski_yol = soru_klasoru / f"{pdf_adi}_soru.json"
+    if yeni_yol.exists():
+        return yeni_yol
+    if eski_yol.exists():
+        return eski_yol
+    return None
 
-dosyalar = os.listdir(girdi_klasoru)
 
-for dosya in dosyalar:
-    if dosya.lower().endswith(".pdf"):
-        pdf_yolu = os.path.join(girdi_klasoru, dosya)
-        yeni_ad = os.path.splitext(dosya)[0] + "_ozet.md"
-        cikti_yolu = os.path.join(cikti_klasoru, yeni_ad)
-        temel_ad = os.path.splitext(dosya)[0] + "_soru.json"
-        soru_yolu = os.path.join(soru_klasoru, temel_ad)
+def toplu_isle(
+    girdi_klasoru: Path = GIRDI_KLASORU,
+    cikti_klasoru: Path = CIKTI_KLASORU,
+    soru_klasoru: Path = SORU_KLASORU,
+    profil: str = VARSAYILAN_PROFIL,
+) -> None:
+    cikti_klasoru.mkdir(parents=True, exist_ok=True)
+    soru_klasoru.mkdir(parents=True, exist_ok=True)
 
-        if os.path.exists(cikti_yolu) and os.path.exists(soru_yolu):
-            print(f"Zaten mevcut, atlanıyor: {cikti_yolu}")
+    if not girdi_klasoru.exists():
+        girdi_klasoru.mkdir(parents=True, exist_ok=True)
+        print(f"'{girdi_klasoru}' klasörü oluşturuldu. PDF dosyalarını içine ekleyip tekrar çalıştırın.")
+        return
+
+    pdf_dosyalari = sorted(
+        p for p in girdi_klasoru.iterdir() if p.is_file() and p.suffix.lower() == ".pdf"
+    )
+    if not pdf_dosyalari:
+        print(f"'{girdi_klasoru}' klasöründe işlenecek PDF dosyası bulunamadı.")
+        return
+
+    client = None
+
+    for pdf_yolu in pdf_dosyalari:
+        ozet_yolu = cikti_klasoru / guvenli_dosya_adi(pdf_yolu.name, "_ozet.md")
+        soru_yolu = soru_klasoru / guvenli_dosya_adi(pdf_yolu.name, "_soru.json")
+        mevcut_soru = _mevcut_soru_dosyasi(pdf_yolu.name, soru_klasoru)
+
+        ozet_gerekli = not ozet_yolu.exists()
+        soru_gerekli = mevcut_soru is None
+
+        if not ozet_gerekli and not soru_gerekli:
+            print(f"Zaten mevcut, atlanıyor: {pdf_yolu.name}")
             continue
 
-        print(f"Bulunan: {pdf_yolu}")
+        print(f"\nİşleniyor: {pdf_yolu}")
+        try:
+            pdf_icerigi = pdf_metin_cikar(pdf_yolu)
+        except Exception as hata:
+            print(f"PDF okunamadı ({pdf_yolu.name}): {hata}")
+            continue
 
-        # 2. PDF'i oku
-        print("PDF okunuyor...")
-        okuyucu = PdfReader(pdf_yolu)
-        tum_metin = ""
-        for sayfa in okuyucu.pages:
-            tum_metin += sayfa.extract_text() + "\n"
+        bos_notu = (
+            f" (boş/taranmış atlanan: {pdf_icerigi.bos_sayfa_sayisi})"
+            if pdf_icerigi.bos_sayfa_sayisi
+            else ""
+        )
+        print(f"Okunan sayfa sayısı: {pdf_icerigi.sayfa_sayisi}{bos_notu}")
 
-        # --- BÖLÜM 1: MARKDOWN ÖZET (Yoksa üret) ---
-        if not os.path.exists(cikti_yolu):
-            istek = f"""
-Aşağıdaki kanun metnini incele ve bana şu iki başlık altında çıktı üret:
-1. TEMEL KAVRAMLAR VE ÖZET: En kritik maddeleri ve tanımları madde madde özetle.
-2. ÇALIŞMA SORULARI: Bu metinden sınavda çıkabilecek 20 adet çoktan seçmeli soru hazırla ve en alta cevap anahtarını ekle.
+        if client is None:
+            try:
+                client = istemci_olustur()
+            except RuntimeError as hata:
+                print(f"Durduruldu: {hata}")
+                sys.exit(1)
 
-METİN:
-{tum_metin}
-"""
-            for model_adi in modeller:
-                try:
-                    print(f"Özet hazırlanıyor ({model_adi})... Lütfen bekleyin.")
-                    response = client.models.generate_content(
-                        model=model_adi,
-                        contents=istek,
-                        config=types.GenerateContentConfig(
-                            system_instruction=sistem_rolu
-                        )
-                    )
+        if ozet_gerekli:
+            try:
+                ozet_metni, kullanilan_model = ozet_uret(
+                    pdf_icerigi=pdf_icerigi,
+                    soru_sayisi=OZET_SORU_SAYISI,
+                    profil=profil,
+                    client=client,
+                    durum_bildir=print,
+                )
+                ozet_yolu.write_text(ozet_metni, encoding="utf-8")
+                print(f"Başarılı! Özet '{ozet_yolu}' dosyasına kaydedildi ({kullanilan_model}).")
+            except Exception as hata:
+                print(f"Özet üretilemedi ({pdf_yolu.name}): {hata}")
 
-                    with open(cikti_yolu, "w", encoding="utf-8") as cikti_dosyasi:
-                        cikti_dosyasi.write(response.text)
+        if soru_gerekli:
+            try:
+                sonuc = soru_uret(
+                    pdf_icerigi=pdf_icerigi,
+                    soru_sayisi=JSON_SORU_SAYISI,
+                    profil=profil,
+                    client=client,
+                    durum_bildir=print,
+                )
+                sorulari_kaydet(sonuc.sorular, soru_yolu)
+                print(
+                    f"Başarılı! {len(sonuc.sorular)} doğrulanmış soru "
+                    f"'{soru_yolu}' dosyasına kaydedildi ({sonuc.model_adi})."
+                )
+            except Exception as hata:
+                print(f"Soru bankası üretilemedi ({pdf_yolu.name}): {hata}")
 
-                    print(f"Başarılı! Özet '{cikti_yolu}' dosyasına kaydedildi.")
-                    break
-                except Exception as hata:
-                    print(f"{model_adi} yoğun veya hata verdi ({hata}), sıradaki modele geçiliyor...")
 
-        # --- BÖLÜM 2: JSON SORU BANKASI (Yoksa üret) ---
-        if not os.path.exists(soru_yolu):
-            istek_soru = f"""
-Aşağıdaki kanun metninden sınavda çıkabilecek zorlukta 15 adet çoktan seçmeli (5 şıklı: A, B, C, D, E) soru hazırla.
-Çıktıyı SADECE aşağıdaki JSON formatında ver, başına veya sonuna hiçbir açıklama ekleme:
-[
-  {{
-    "soru": "Soru metni?",
-    "siklar": {{
-      "A": "A şıkkı",
-      "B": "B şıkkı",
-      "C": "C şıkkı",
-      "D": "D şıkkı",
-      "E": "E şıkkı"
-    }},
-    "dogru_cevap": "A",
-    "aciklama": "Doğru cevabın ilgili kanun maddesine dayanan kısa açıklaması."
-  }}
-]
-
-METİN:
-{tum_metin}
-"""
-            for model_adi in modeller:
-                try:
-                    print(f"JSON soru bankası hazırlanıyor ({model_adi})... Lütfen bekleyin.")
-                    response = client.models.generate_content(
-                        model=model_adi,
-                        contents=istek_soru,
-                        config=types.GenerateContentConfig(
-                            system_instruction=sistem_rolu,
-                            response_mime_type="application/json"
-                        )
-                    )
-
-                    soru_verisi = json.loads(response.text)
-                    with open(soru_yolu, "w", encoding="utf-8") as soru_dosyasi:
-                        json.dump(soru_verisi, soru_dosyasi, ensure_ascii=False, indent=2)
-
-                    print(f"Başarılı! Soru bankası '{soru_yolu}' dosyasına kaydedildi.\n")
-                    break
-                except Exception as hata:
-                    print(f"{model_adi} yoğun veya hata verdi ({hata}), sıradaki modele geçiliyor...")
+if __name__ == "__main__":
+    toplu_isle()
