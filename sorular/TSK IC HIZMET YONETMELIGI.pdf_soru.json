@@ -1,0 +1,182 @@
+[
+  {
+    "soru": "Türk Silâhlı Kuvvetleri İç Hizmet Yönetmeliği'ne göre, komutanın merkezden veya gemisinden uzaklaşması veyahut hizmet edemeyecek derecede mazeretinin vukuu halinde komutana vekâlet bırakılması ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "siklar": {
+      "A": "Kuruluşuna göre rütbe ve kıdemce komutanın rütbesine en yakın muharip sınıfa mensup ast vekil bırakılır.",
+      "B": "Gemilerde doğrudan 2 nci komutan vekil bırakılır.",
+      "C": "Hava Kuvvetleri Komutanlığı uçuş birliklerinde uçucu subaylardan rütbece en kıdemlisi vekil bırakılır.",
+      "D": "Vekâlet durumu üst makamlara bildirilir, ancak gizlilik esası gereğince ast birlik ve personele tebliğ edilmez.",
+      "E": "Komutanlığına hem muharip hem de muharip olmayan sınıftan personelin atanabildiği birliklerde komutana rütbe ve kıdemce en yakın ast vekil bırakılır."
+    },
+    "dogru_cevap": "D",
+    "aciklama": "Yönetmeliğin 34 üncü maddesine göre 'Vekâlet durumu üst makamlara bildirilir, ast birlik ve personele tebliğ edilir.' Tebliğ edilmeyeceğine ilişkin hüküm yanlıştır."
+  },
+  {
+    "soru": "Türk Silâhlı Kuvvetleri İç Hizmet Yönetmeliği'ne göre, amirlerin astlar tarafından yapılan müracaatları incelemesi ve sonuçlandırması sürecine ilişkin süreler hakkında aşağıdakilerden hangisi doğrudur?",
+    "siklar": {
+      "A": "Amir kendi yetkisi dışındaki müracaatları en geç 3 gün içinde daha büyük makama gönderir; yetkili makam ise en geç 1 ay içinde neticeyi bildirmeye mecburdur.",
+      "B": "Amir kendi yetkisi dışındaki müracaatları en geç 5 gün içinde daha büyük makama gönderir; yetkili makam ise en geç 15 gün içinde neticeyi bildirmeye mecburdur.",
+      "C": "Amir kendi yetkisi dışındaki müracaatları derhal gönderir; yetkili makam ise en geç 2 ay içinde neticeyi bildirmeye mecburdur.",
+      "D": "Amir kendi yetkisi dışındaki müracaatları en geç 7 gün içinde daha büyük makama gönderir; yetkili makam ise en geç 30 iş günü içinde neticeyi bildirmeye mecburdur.",
+      "E": "Amir kendi yetkisi dışındaki müracaatları en geç 24 saat içinde daha büyük makama gönderir; yetkili makam ise en geç 15 gün içinde neticeyi bildirmeye mecburdur."
+    },
+    "dogru_cevap": "A",
+    "aciklama": "Madde 42'ye göre amirler selâhiyetleri dışındaki müracaatları icabediyorsa kendi fikirlerini de yazarak en geç üç gün zarfında daha büyük makama gönderirler. Yetkili makam da en geç bir ay içinde neticeyi müracaat sahibine bildirmeye mecburdur."
+  },
+  {
+    "soru": "Türk Silâhlı Kuvvetleri İç Hizmet Yönetmeliği'ne göre, disiplin amirleri tarafından verilen cezaların üst amire bildirilmesi ve cezasını bitiren personelin durumu amirine bildirmesi ile ilgili süreler sırasıyla hangi seçenekte doğru verilmiştir?",
+    "siklar": {
+      "A": "24 saat - 24 saat",
+      "B": "Nihayet 2 gün - Nihayet 48 saat",
+      "C": "Nihayet 3 gün - Nihayet 24 saat",
+      "D": "Nihayet 48 saat - Nihayet 3 gün",
+      "E": "Nihayet 7 gün - Nihayet 5 gün"
+    },
+    "dogru_cevap": "B",
+    "aciklama": "Madde 55'e göre disiplin amirleri tarafından verilen cezalar nihayet 2 gün içinde bir derece üst amire bildirilir. Madde 56'ya göre cezasını bitiren personel nihayet 48 saat zarfında cezayı veren amire gidip cezasını çektiğini bildirir."
+  },
+  {
+    "soru": "Türk Silâhlı Kuvvetleri İç Hizmet Yönetmeliği'ne göre, beklenmeyen felaketler nedeniyle izninin uzatılması için ilk amirine müracaat eden izinlinin müracaatıyla alacağı cevap arasında geçen ve sorumlu tutulmayacağı süre en fazla ne kadardır?",
+    "siklar": {
+      "A": "3 gün",
+      "B": "5 gün",
+      "C": "6 gün",
+      "D": "7 gün",
+      "E": "10 gün"
+    },
+    "dogru_cevap": "C",
+    "aciklama": "Madde 57/b'ye göre: 'Amir tarafından izni uzatılmadığı takdirde izinli bu müracaatla alacağı cevap arasında geçen müddet için sorumlu tutulmaz. Bu müddet hiç bir suretle 6 günü geçemez.'"
+  },
+  {
+    "soru": "Türk Silâhlı Kuvvetleri İç Hizmet Yönetmeliği'ne göre, acemi erlerin gece yatısına izinli bırakılabilmesi için kural olarak en az ne kadar süre eğitim görmüş olmaları şarttır?",
+    "siklar": {
+      "A": "15 gün",
+      "B": "3 hafta",
+      "C": "Bir ay",
+      "D": "Kırk beş gün",
+      "E": "İki ay"
+    },
+    "dogru_cevap": "C",
+    "aciklama": "Madde 67'ye göre 'Acemi erlerin gece yatısına izinli bırakılması ancak bir ay eğitim gördükten sonra caizdir.'"
+  },
+  {
+    "soru": "Türk Silâhlı Kuvvetleri İç Hizmet Yönetmeliği'ne göre, Silâhlı Kuvvetlerden ilişiği kesilen her asker, ilişiğinin kesildiği tarihten itibaren ne kadar süre içinde üniformasını çıkarmaya mecburdur?",
+    "siklar": {
+      "A": "15 gün",
+      "B": "Bir ay",
+      "C": "45 gün",
+      "D": "İki ay",
+      "E": "Derhal"
+    },
+    "dogru_cevap": "B",
+    "aciklama": "Madde 72'ye göre 'Her asker, Silâhlı Kuvvetlerden ilişiği kesildiği tarihten itibaren bir ay içinde üniformasını çıkarmaya mecburdur.'"
+  },
+  {
+    "soru": "Türk Silâhlı Kuvvetleri İç Hizmet Yönetmeliği'ne göre, erkek erbaş ve erlerin saç tıraşı ölçüleri aşağıdakilerden hangisinde doğru olarak belirtilmiştir?",
+    "siklar": {
+      "A": "Üstte 5 cm, yanlarda 1 cm",
+      "B": "Üstte 6 cm, yanlarda 2 cm",
+      "C": "Üstte 4 cm, yanlarda 2 cm",
+      "D": "Üstte 5 cm, yanlarda 2 cm",
+      "E": "Üstte 7 cm, yanlarda 3 cm"
+    },
+    "dogru_cevap": "B",
+    "aciklama": "Madde 83/a'ya göre: 'Erbaş ve erlerin (uzman erbaş ve uzman jandarma dahil) saçları; üstte 6 cm. yanlarda ise 2 cm. olacak ve kulak üstüne düşmeyecek şekilde traş edilir.'"
+  },
+  {
+    "soru": "Türk Silâhlı Kuvvetleri İç Hizmet Yönetmeliği'ne göre, sancak ile ilgili aşağıdaki hükümlerden hangisi yanlıştır?",
+    "siklar": {
+      "A": "Sancak Cumhurbaşkanından başka kimseye tazim yapmaz.",
+      "B": "Sancak, kılıfından çıkarılmış ve açılmış iken herkes tarafından selamlanır.",
+      "C": "Yürüyüşlerde sancak bulunursa alayın kol başında (önünde) bulunur.",
+      "D": "İçtimalarda sancak kıtanın sol başında yer alır.",
+      "E": "Merasim geçişlerinde sancak kıtanın ortası ilerisinde bulunur."
+    },
+    "dogru_cevap": "D",
+    "aciklama": "Madde 88/d bendine göre sancak: 'Yürüyüşlerde sancak bulunursa: Alayın (...) kol başında (Önünde), içtimalarda sağ başında ve merasim geçişlerinde; kıtanın ortası ilerisinde bulunur.' Sol başında bulunur ifadesi yanlıştır."
+  },
+  {
+    "soru": "Türk Silâhlı Kuvvetleri İç Hizmet Yönetmeliği'ne göre, MSB tarafından yayımlanan listede adları yazılı siyasi olmayan dernekler ile spor kulüplerine giren veya çıkan personelin durumu en yakın amirine bildirme süresi nedir?",
+    "siklar": {
+      "A": "3 gün",
+      "B": "24 saat",
+      "C": "Yedi gün",
+      "D": "15 gün",
+      "E": "Bir ay"
+    },
+    "dogru_cevap": "C",
+    "aciklama": "Madde 125'e göre 'Girenler ve çıkanlar Millî Savunma Bakanlığına bildirilmek üzere yedi gün içinde en yakın âmirine yazı ile bildirmeye mecburdur.'"
+  },
+  {
+    "soru": "Türk Silâhlı Kuvvetleri İç Hizmet Yönetmeliği'ne göre, yürürken selamlama mesafeleri ile ilgili aşağıdakilerden hangisi doğrudur?",
+    "siklar": {
+      "A": "Tam karşılıklı gelişlerde üste altı adım kala başlar, selâmlanan bir adım geçilince biter.",
+      "B": "Tam karşılıklı gelişlerde üste üç adım kala başlar, selâmlanan iki adım geçilince biter.",
+      "C": "Aynı istikamette yürüyen bir ast üstünün yanından geçerken üste üç adım kala başlar, üç adım geçilince biter.",
+      "D": "Aynı istikamette yürüyen bir ast üstünün yanından geçerken üste iki adım kala başlar, bir adım geçilince biter.",
+      "E": "Tam karşılıklı gelişlerde üste beş adım kala başlar, bir adım kala biter."
+    },
+    "dogru_cevap": "A",
+    "aciklama": "Madde 137/d'ye göre: '1. Tam karşılıklı gelişlerde selâmlama; selâmlanacak olana altı adım kala başlar, selâmlanan bir adım geçilince biter. 2. Aynı istikamette yürüyen bir ast, üstünün yanından geçerken selâmlamaya üste bir adım kala başlar, selâmlanan bir adım geçilince biter.'"
+  },
+  {
+    "soru": "Türk Silâhlı Kuvvetleri İç Hizmet Yönetmeliği'ne göre, kışla kapılarının kapatılması ve açılması ile ilgili kural aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Bütün kapılar gün batımında kapanır, gün doğumunda açılır.",
+      "B": "Nizam karakolunun bulunduğu kapı hariç diğerleri yat borusunda kapanır ve kalk borusunda açılır.",
+      "C": "Bütün kapılar yat borusunda kapanır ve mesai başlangıcında açılır.",
+      "D": "Nizam karakolu kapısı da dahil tüm tali kapılar saat 22.00'de kapanır, saat 06.00'da açılır.",
+      "E": "Tali kapılar ancak garnizon komutanının yazılı emriyle açılabilir, sürekli kilitli tutulur."
+    },
+    "dogru_cevap": "B",
+    "aciklama": "Madde 190'a göre 'Kışla, konak ve ordugâhlarda birden ziyade kapu varsa nizam karakolunun bulunduğu kapudan başkası yat borusunda kapanır ve kalk borusunda açılır.'"
+  },
+  {
+    "soru": "Türk Silâhlı Kuvvetleri İç Hizmet Yönetmeliği'ne göre, birlik komutanlarının er ve erbaşlar için tutmak ve muhafaza etmekle sorumlu olduğu matbu 'vizite defteri'nin saklanma süresi ne kadardır?",
+    "siklar": {
+      "A": "1 yıl",
+      "B": "2 yıl",
+      "C": "3 yıl",
+      "D": "5 yıl",
+      "E": "10 yıl"
+    },
+    "dogru_cevap": "D",
+    "aciklama": "Madde 284'e göre 'Kıta karargâh ve kurumlardaki birlik kumandanları er ve erbaşlar için bir matbu vizite defteri tutmak ve bunu (5) yıl muhafaza etmekten sorumludur.'"
+  },
+  {
+    "soru": "Türk Silâhlı Kuvvetleri İç Hizmet Yönetmeliği'nin 382 nci maddesine göre nöbet hizmetine dâhil edilmeyecek personele ilişkin aşağıdaki eşleştirmelerden hangisi yanlıştır?",
+    "siklar": {
+      "A": "Albaylar - Nöbete dahil edilmez",
+      "B": "Uzman tabip raporuyla belgelemek koşulu ile hamileliğin tespit edilmesinden itibaren doğumdan sonraki iki yıl süre ile bayan personel - Nöbete dahil edilmez",
+      "C": "Astsubaylıktan subaylığa geçen personelden 20 hizmet yılını dolduranlar - Nöbete dahil edilmez",
+      "D": "Kurmay Başkanları veya vekilleri ile disiplin subayları - Nöbete dahil edilmez",
+      "E": "İki kademeli kıdemli başçavuşlar - Nöbete dahil edilmez"
+    },
+    "dogru_cevap": "C",
+    "aciklama": "Madde 382/f bendine göre 'Astsubaylıktan subaylığa geçen personelden 23 hizmet yılını dolduranlar' nöbetten muaf tutulur. 20 hizmet yılı ifadesi yanlıştır."
+  },
+  {
+    "soru": "Türk Silâhlı Kuvvetleri İç Hizmet Yönetmeliği'ne göre, nöbetçilerin değiştirilme süreleri ve bu sürenin zaruri hallerde uzatılmasına dair sınır aşağıdakilerden hangisinde doğru verilmiştir?",
+    "siklar": {
+      "A": "Genel olarak 1 saatte bir değiştirilir; çoğaltma en fazla 2 saati geçemez.",
+      "B": "Genel olarak 2 saatte bir değiştirilir; çoğaltma en fazla 4 saati geçemez.",
+      "C": "Genel olarak 2 saatte bir değiştirilir; çoğaltma en fazla 3 saati geçemez.",
+      "D": "Genel olarak 3 saatte bir değiştirilir; çoğaltma en fazla 6 saati geçemez.",
+      "E": "Genel olarak 4 saatte bir değiştirilir; çoğaltma yapılamaz."
+    },
+    "dogru_cevap": "B",
+    "aciklama": "Madde 636'ya göre: 'Nöbetçiler genel olarak iki saatte bir değiştirilir. Ancak nöbet hizmetinin ve iklim şartlarının özelliği dolayısiyle zaruri hallerde bu müddetler azaltılabilir veya çoğaltılabilir. Çoğaltma 4 saati geçemez.'"
+  },
+  {
+    "soru": "Türk Silâhlı Kuvvetleri İç Hizmet Yönetmeliği'ne göre 'Hazır kıt'a' ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "siklar": {
+      "A": "Hazır kıtanın teşkil edileceği zaman ve kuvvetini kural olarak garnizon kumandanı bildirir.",
+      "B": "Hazır kıtanın kuvveti en az üç kişiden birliğin tamamına kadar olabilir.",
+      "C": "Hazır kıta komutanı görevlendirilen birliğin büyüklüğüne bağlı olarak subay, astsubay, uzman jandarma veya uzman erbaş olabilir.",
+      "D": "Bir kışlada başka başka sınıflardan asker bulunursa bu kıta kaideten süvari veya motorlu sınıflardan tertip olunur.",
+      "E": "Hazır kıtanın nöbetle uyku uyuyup uyumayacağı hazır kıtayı çıkaran kumandanca emredilir."
+    },
+    "dogru_cevap": "D",
+    "aciklama": "Madde 645'e göre 'Bir kışlada başka başka sınıflardan asker bulunursa bu kıt'a kaideten yaya sınıflardan sıra ile tertip olunur. Eğer kışlada yaya sınıftan asker yoksa o zaman bu kıt'a kışlada oturan sınıftan yaya ve lüzumunda atlı ve motorlu olarak tertip edilir.' Süvari veya motorlu sınıflardan tertip olunacağına dair ifade yanlıştır."
+  }
+]

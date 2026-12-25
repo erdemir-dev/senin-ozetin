@@ -1,0 +1,182 @@
+[
+  {
+    "soru": "6245 sayılı Harcırah Kanunu'na göre aşağıdakilerden hangisi harcırahın unsurlarından biri değildir?",
+    "siklar": {
+      "A": "Yol masrafı",
+      "B": "Yevmiye (Gündelik)",
+      "C": "Aile masrafı",
+      "D": "Yer değiştirme masrafı",
+      "E": "Konaklama tazminatı"
+    },
+    "dogru_cevap": "E",
+    "aciklama": "Madde 5'e göre harcırah; yol masrafı, yevmiye, aile masrafı ve yer değiştirme masrafını ihtiva eder."
+  },
+  {
+    "soru": "6245 sayılı Harcırah Kanunu'na göre, aşağıdaki kurum veya kuruluşlardan hangisi bu kanun hükümlerine tabi değildir?",
+    "siklar": {
+      "A": "Umumi muvazeneye dahil daireler",
+      "B": "Mülhak bütçeli idareler",
+      "C": "Köy bütçeleri",
+      "D": "Sermayesinin yarısından fazlası devlete ait teşekküller",
+      "E": "Özel bütçeli idareler"
+    },
+    "dogru_cevap": "C",
+    "aciklama": "Madde 1/a hükmüne göre umumi muvazeneye dahil dairelerle mülhak ve hususi bütçeli idareler kapsama dahildir ancak köy bütçeleri hariç tutulmuştur."
+  },
+  {
+    "soru": "6245 sayılı Harcırah Kanunu'nun 7. maddesine göre, gündelik ile çalışanların harcırahı nasıl hesaplanır?",
+    "siklar": {
+      "A": "Gündeliklerinin 15 katına en yakın memur aylık tutarı üzerinden",
+      "B": "Gündeliklerinin 20 katına en yakın memur aylık tutarı üzerinden",
+      "C": "Gündeliklerinin 30 katına en yakın memur aylık tutarı üzerinden",
+      "D": "Gündeliklerinin 45 katına en yakın memur aylık tutarı üzerinden",
+      "E": "Her zaman 1. derece memur aylığı üzerinden"
+    },
+    "dogru_cevap": "C",
+    "aciklama": "Madde 7'ye göre gündelik ile çalışanların harcırahı gündeliklerinin 30 katına en yakın memur aylık tutarı üzerinden hesaplanır ve 4. derecedeki memurlara verilen miktarı geçemez."
+  },
+  {
+    "soru": "6245 sayılı Harcırah Kanunu'na göre, henüz rütbe almamış askeri öğrencilerin öğrenim, resmi davet ve mübadele nedeniyle yurtdışında bulundukları sürece kendilerine hangi rütbedeki subayın yurtdışı gündeliği ödenir?",
+    "siklar": {
+      "A": "Asteğmen",
+      "B": "Teğmen",
+      "C": "Üsteğmen",
+      "D": "Yüzbaşı",
+      "E": "Binbaşı"
+    },
+    "dogru_cevap": "B",
+    "aciklama": "Madde 8'e göre henüz rütbe almamış askeri öğrenciler ile Jandarma ve Sahil Güvenlik adına okuyan öğrencilere yurtdışında bulundukları sürece teğmen rütbesindeki subayın yurtdışı gündeliği ödenir."
+  },
+  {
+    "soru": "6245 sayılı Harcırah Kanunu'nun 15. maddesine göre, kıta halinde ve bir kumanda altında hareket eden askeri birliklerde intikal edilen yerde yeme ve konaklama ihtiyaçlarının ikisi de karşılanmayanlara ilk 90 gün ve takip eden 90 gün için hangi oranlarda gündelik ödenir?",
+    "siklar": {
+      "A": "İlk 90 gün tam, takip eden 90 gün 1/2",
+      "B": "İlk 90 gün 1/2, takip eden 90 gün 1/4",
+      "C": "İlk 90 gün tam, takip eden 90 gün 2/3",
+      "D": "İlk 90 gün 2/3, takip eden 90 gün 1/3",
+      "E": "Tüm 180 gün boyunca tam"
+    },
+    "dogru_cevap": "A",
+    "aciklama": "Madde 15'e göre yeme ve konaklama ihtiyaçları karşılanmayanlara ilk 90 gün için tam, takip eden 90 gün için 1/2 oranında gündelik ödenir. 180 günü aşan görevlendirmeler için gündelik verilmez."
+  },
+  {
+    "soru": "6245 sayılı Harcırah Kanunu'na göre, kıta halinde hareket eden askeri birliklerde memuriyet mahalli dışında yurt içi limanlarda gemide geçirilen günler için (diğer hükümlerden yararlanmayanlara) en fazla kaç gün ve hangi oranda gündelik ödenir?",
+    "siklar": {
+      "A": "60 gün için 1/2 oranında",
+      "B": "90 gün için 1/4 oranında",
+      "C": "90 gün için 1/2 oranında",
+      "D": "180 gün için 1/4 oranında",
+      "E": "30 gün için tam"
+    },
+    "dogru_cevap": "B",
+    "aciklama": "Madde 15'e göre memuriyet mahalli dışında yurt içi limanlarda gemide geçirilen günler için yukarıdaki hükümlerden yararlanmayanlara sadece 90 gün için 1/4 oranında gündelik ödenir."
+  },
+  {
+    "soru": "6245 sayılı Harcırah Kanunu'nun 18. maddesine göre, mesleki ve sıhhi yeterliklerinin tespiti veya imtihan için memuriyet mahalli dışına gönderilenlere, gönderildikleri yerde geçen sürenin en çok kaç günü için gündelik ödenir?",
+    "siklar": {
+      "A": "3 gün",
+      "B": "5 gün",
+      "C": "7 gün",
+      "D": "10 gün",
+      "E": "15 gün"
+    },
+    "dogru_cevap": "C",
+    "aciklama": "Madde 18/a'ya göre bu amaçla gönderilenlere gidiş ve dönüşleri için yol masrafı ve gündelik ile gönderildikleri yerde geçen sürenin en çok 7 günü için gündelik ödenir."
+  },
+  {
+    "soru": "6245 sayılı Harcırah Kanunu'na göre, geçici bir görevle memuriyet mahalli dışındaki bir yere gönderilenlerden buralarda ve yolda öğle (13.00) ve akşam (19.00) yemeği zamanlarından sadece birini geçirenlere hangi oranda gündelik verilir?",
+    "siklar": {
+      "A": "1/4",
+      "B": "1/3",
+      "C": "1/2",
+      "D": "2/3",
+      "E": "Tam gündelik"
+    },
+    "dogru_cevap": "B",
+    "aciklama": "Madde 39'a göre öğle (13.00) ve akşam (19.00) yemeği zamanlarından birini geçirenlere 1/3, ikisini geçirenlere 2/3 ve geceyi de geçirenlere tam gündelik verilir."
+  },
+  {
+    "soru": "6245 sayılı Harcırah Kanunu'nun 42. maddesine göre, yurtiçinde geçici görev ile başka bir yere gönderilenlere bir yıllık dönem zarfında aynı yerde, aynı iş için ve aynı şahsa en fazla kaç gün gündelik verilebilir?",
+    "siklar": {
+      "A": "90 gün",
+      "B": "120 gün",
+      "C": "150 gün",
+      "D": "180 gün",
+      "E": "365 gün"
+    },
+    "dogru_cevap": "D",
+    "aciklama": "Madde 42/a'ya göre yurtiçinde bir yıllık dönem zarfında aynı yerde, aynı iş için ve aynı şahsa 180 günden fazla verilemez. İlk 90 gün tam, takip eden 90 gün 2/3 oranında ödenir."
+  },
+  {
+    "soru": "6245 sayılı Harcırah Kanunu'na göre, yurtdışına geçici görevle gönderilenlere gündelikler nasıl ödenir?",
+    "siklar": {
+      "A": "İlk 90 gün tam, müteakip günler 1/2",
+      "B": "İlk 90 gün tam, müteakip günler 2/3",
+      "C": "İlk 180 gün tam, müteakip günler 2/3",
+      "D": "İlk 180 gün tam, müteakip günler 1/2",
+      "E": "180 günü aşan günler için ödenmez"
+    },
+    "dogru_cevap": "C",
+    "aciklama": "Madde 42/b'ye göre yurtdışında ilk 180 gün tam ve müteakip günler için 2/3 oranında gündelik ödenir."
+  },
+  {
+    "soru": "6245 sayılı Harcırah Kanunu'nun 45. maddesine göre, yurtiçinde yer değiştirme masrafı hesabında memur veya hizmetlinin kendisi için yurtiçi gündeliğinin kaç katı esas alınır?",
+    "siklar": {
+      "A": "10 katı",
+      "B": "15 katı",
+      "C": "20 katı",
+      "D": "30 katı",
+      "E": "40 katı"
+    },
+    "dogru_cevap": "C",
+    "aciklama": "Madde 45/a'ya göre yurtiçinde yer değiştirme masrafı memur veya hizmetlinin kendisi için yurtiçi gündeliğinin 20 katıdır."
+  },
+  {
+    "soru": "6245 sayılı Harcırah Kanunu'na göre, yurtiçinde yer değiştirme masrafında harcıraha müstahak aile fertlerinin her biri için yurtiçi gündeliğinin 10 katı ödenir. Bu miktar en fazla yurtiçi gündeliğinin kaç katını aşamaz?",
+    "siklar": {
+      "A": "20 katını",
+      "B": "30 katını",
+      "C": "32 katını",
+      "D": "40 katını",
+      "E": "50 katını"
+    },
+    "dogru_cevap": "D",
+    "aciklama": "Madde 45/b'ye göre aile fertlerinin her biri için yurtiçi gündeliğinin 10 katı verilir ve bu miktar yurtiçi gündeliğinin 40 katını aşamaz."
+  },
+  {
+    "soru": "6245 sayılı Harcırah Kanunu'nun 56. maddesine göre, açıkta kalan veya vekalet emrine alınan memurların harcırah alabilmek için vazifelerinden ayrıldıkları tarihten itibaren kaç ay içinde müracaat etmeleri gerekir?",
+    "siklar": {
+      "A": "1 ay",
+      "B": "2 ay",
+      "C": "3 ay",
+      "D": "6 ay",
+      "E": "12 ay"
+    },
+    "dogru_cevap": "D",
+    "aciklama": "Madde 56'ya göre belirtilen tarihlerden itibaren 6 ay zarfında müracaat edenlere harcırah verilir. Bu sürenin geçmesinden sonra müracaat edilirse harcırah verilmez."
+  },
+  {
+    "soru": "6245 sayılı Harcırah Kanunu'nun 59. maddesine göre, harcırahını kati olarak veya avans suretiyle alanlardan zati sebepler yüzünden daimi veya muvakkat vazife mahallerine kaç gün içinde hareket etmeyenler aldıkları parayı derhal iade etmeye mecburdurlar?",
+    "siklar": {
+      "A": "7 gün",
+      "B": "10 gün",
+      "C": "15 gün",
+      "D": "30 gün",
+      "E": "45 gün"
+    },
+    "dogru_cevap": "C",
+    "aciklama": "Madde 59'a göre zati sebepler yüzünden daimi veya muvakkat vazife mahallerine 15 gün içinde hareket etmeyenler aldıkları parayı derhal iade etmek zorundadırlar."
+  },
+  {
+    "soru": "6245 sayılı Harcırah Kanunu'nun 59. maddesine göre, daimi memuriyetle bir yere gönderilenler varış tarihinden, muvakkat vazife ile gönderilenler ise dönüş tarihinden itibaren ne kadar süre içinde harcırah beyannamelerini teslim etmelidirler?",
+    "siklar": {
+      "A": "7 gün",
+      "B": "15 gün",
+      "C": "1 ay",
+      "D": "2 ay",
+      "E": "3 ay"
+    },
+    "dogru_cevap": "C",
+    "aciklama": "Madde 59'a göre daimi memuriyette varış tarihinden, muvakkat vazifede ise memuriyet mahalline dönüş tarihinden itibaren 1 ay zarfında harcırah beyannameleri evrak-ı müspiteleri ile birlikte daire amirine teslim edilir."
+  }
+]

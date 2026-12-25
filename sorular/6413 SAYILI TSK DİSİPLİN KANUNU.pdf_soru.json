@@ -1,0 +1,182 @@
+[
+  {
+    "soru": "6413 sayılı Türk Silahlı Kuvvetleri Disiplin Kanunu'nun kapsamına ilişkin olarak aşağıdakilerden hangisi doğrudur?",
+    "siklar": {
+      "A": "Askeri hâkimler kanun kapsamına dahildir.",
+      "B": "Askeri hâkimler hariç subaylar, astsubaylar, uzman erbaşlar, sözleşmeli erbaş ve erler, erbaş ve erler ile askeri öğrencileri kapsar.",
+      "C": "Yalnızca subay ve astsubayları kapsar, erbaş ve erler bu kanun dışındadır.",
+      "D": "Askeri öğrencileri ve uzman erbaşları kapsamaz, sadece subayları kapsar.",
+      "E": "Sözleşmeli erbaş ve erler ile askeri hâkimler kanunun kapsamındadır."
+    },
+    "dogru_cevap": "B",
+    "aciklama": "Kanunun 2. maddesine göre bu Kanun; askeri hâkimler hariç subaylar, astsubaylar, uzman erbaşlar, sözleşmeli erbaş ve erler, erbaş ve erler ile askeri öğrencileri kapsar."
+  },
+  {
+    "soru": "Aynı fiil nedeniyle bu Kanunda yazılı disiplin cezalarından kaç tanesi verilebilir?",
+    "siklar": {
+      "A": "Fiilin ağırlığına göre en fazla üç disiplin cezası verilebilir.",
+      "B": "Aynı fiil nedeniyle bu Kanunda yazılı disiplin cezalarından birden fazlası verilemez.",
+      "C": "Hem uyarma hem de kınama cezası birlikte verilebilir.",
+      "D": "Disiplin amirinin takdirine bağlı olarak birden fazla ceza uygulanabilir.",
+      "E": "Adli soruşturma açılmışsa iki disiplin cezası verilebilir."
+    },
+    "dogru_cevap": "B",
+    "aciklama": "Kanunun 4. maddesinin ikinci fıkrasına göre, aynı fiil nedeniyle bu Kanunda yazılı disiplin cezalarından birden fazlası verilemez."
+  },
+  {
+    "soru": "Takdir hakkının kullanımı ile ilgili olarak 6413 sayılı Kanun'a göre aşağıdakilerden hangisi yanlıştır?",
+    "siklar": {
+      "A": "Takdir hakkı mutlaka gerekçeli olarak kullanılır.",
+      "B": "Takdir hakkı ölçülü, adaletli ve hakkaniyetli bir şekilde kullanılır.",
+      "C": "Disiplinsizliğin işleniş biçimi takdir hakkı kullanılırken göz önüne alınır.",
+      "D": "İtiraz üzerine yetkili makamlarca verilen kararlar hariç, hiçbir idari makam takdir hakkının kaldırılması sonucunu doğuran bir karar veremez.",
+      "E": "Disiplin amirleri takdir haklarını gerekçesiz olarak da kullanabilirler."
+    },
+    "dogru_cevap": "E",
+    "aciklama": "Kanunun 6. maddesinin ikinci fıkrasına göre takdir hakkı mutlaka gerekçeli olarak kullanılır; dolayısıyla gerekçesiz kullanılamaz."
+  },
+  {
+    "soru": "Disiplin soruşturmacısı olarak görevlendirilecek kişilere ilişkin olarak aşağıdakilerden hangisi doğrudur?",
+    "siklar": {
+      "A": "Sadece tek bir subay görevlendirilebilir, heyet kurulamaz.",
+      "B": "Tek bir kişi görevlendirilebileceği gibi en az üç kişiden oluşan bir heyet de görevlendirilebilir.",
+      "C": "Heyet üyelerinin tamamı hakkında soruşturma yapılacak kişiden rütbe veya kıdemce büyük olmak zorundadır.",
+      "D": "Heyet başkanı da dahil olmak üzere her durumda ast rütbeli personel görevlendirilebilir.",
+      "E": "Disiplin soruşturmacısı olarak sadece askeri hâkimler görevlendirilebilir."
+    },
+    "dogru_cevap": "B",
+    "aciklama": "Kanunun 7. maddesinin ikinci fıkrasına göre disiplin soruşturmacısı olarak tek bir kişi görevlendirilebileceği gibi en az üç kişiden oluşan bir heyet de görevlendirilebilir."
+  },
+  {
+    "soru": "Disiplin amiri olabilmek için aranan şartlar arasında aşağıdakilerden hangisi yer almaz?",
+    "siklar": {
+      "A": "Amir konumunda olunması",
+      "B": "Disiplin cezası verilecek personelden rütbe veya kıdemce büyük olunması",
+      "C": "Subay, astsubay veya uzman erbaş statüsündeki personel için ilgili mevzuata göre sicil verme yetkisinin bulunması",
+      "D": "Askeri öğrenci statüsündeki personel için sicil verme yetkisinin bulunması şartı",
+      "E": "A ve B seçeneklerindeki şartların sağlanması"
+    },
+    "dogru_cevap": "D",
+    "aciklama": "Kanunun 8. maddesinin üçüncü fıkrasına göre sicil verme yetkisi şartı subay, astsubay ve uzman erbaş statüsündeki personel için aranır, askeri öğrenciler bu kapsamda sayılmamıştır."
+  },
+  {
+    "soru": "Aşağıdakilerden hangisi üst disiplin amirlerinin disiplin soruşturması yapma ve ceza verme yetkisini kullanabileceği hâllerden biri değildir?",
+    "siklar": {
+      "A": "Disiplinsizlik, daha ağır bir disiplin cezası verilmesi amacıyla kendisine iletilmiş veya kendisi tarafından buna gerek görülmüşse",
+      "B": "Disiplinsizliğe bizzat şahit olmuşsa",
+      "C": "Disiplinsizlik, resmî saygınlığına ve makamına karşı işlenmişse",
+      "D": "Disiplinsizlik yapan personel astı konumunda değilse",
+      "E": "Bu Kanuna göre cezalandırılması zorunlu olan bir disiplinsizlik, bilinmesine rağmen kendinden önceki disiplin amirleri tarafından cezasız bırakılmışsa"
+    },
+    "dogru_cevap": "D",
+    "aciklama": "Kanunun 9. maddesinde üst disiplin amirlerinin yetkilerini kullanacağı hâller sayılmıştır; 'personele astı konumunda olunmaması' bu bentler arasında yer almaz."
+  },
+  {
+    "soru": "Subay, astsubay ve uzman erbaşlar ile sözleşmeli erbaş ve erler hakkında verilebilecek disiplin cezaları ağırlık derecesine göre aşağıdakilerin hangisinde doğru sıralanmıştır?",
+    "siklar": {
+      "A": "Uyarma - Kınama - Aylıktan kesme - Hizmete kısmi süreli devam - Oda hapsi - Hizmet yerini terk etmeme - Silahlı Kuvvetlerden ayırma",
+      "B": "Uyarma - Kınama - Hizmete kısmi süreli devam - Aylıktan kesme - Hizmet yerini terk etmeme - Oda hapsi - Silahlı Kuvvetlerden ayırma",
+      "C": "Kınama - Uyarma - Aylıktan kesme - Hizmet yerini terk etmeme - Hizmete kısmi süreli devam - Oda hapsi - Silahlı Kuvvetlerden ayırma",
+      "D": "Uyarma - Hizmete kısmi süreli devam - Kınama - Aylıktan kesme - Oda hapsi - Hizmet yerini terk etmeme - Silahlı Kuvvetlerden ayırma",
+      "E": "Kınama - Aylıktan kesme - Uyarma - Hizmet yerini terk etmeme - Hizmete kısmi süreli devam - Oda hapsi - Silahlı Kuvvetlerden ayırma"
+    },
+    "dogru_cevap": "B",
+    "aciklama": "Kanunun 11. maddesinin birinci fıkrasına göre ceza türleri ağırlık derecesine göre; uyarma, kınama, hizmete kısmi süreli devam, aylıktan kesme, hizmet yerini terk etmeme, oda hapsi ve Silahlı Kuvvetlerden ayırma şeklinde sıralanmıştır."
+  },
+  {
+    "soru": "Hizmete kısmi süreli devam cezası ile ilgili olarak aşağıdakilerden hangisi yanlıştır?",
+    "siklar": {
+      "A": "Mesai sonrasında günde üç saati geçmeyecek şekilde yaptırılır.",
+      "B": "Her hâlde saat 24.00'ü geçmeyecek şekilde uygulanır.",
+      "C": "Tatil günlerinde de yerine getirilir.",
+      "D": "Kadro görevinde veya kadro görevi dışında statüsüne uygun askeri hizmetlerin yaptırılmasıdır.",
+      "E": "Cezanın yerine getirilmesi esnasında personel hizmette sayılır."
+    },
+    "dogru_cevap": "C",
+    "aciklama": "Kanunun 12. maddesinin üçüncü fıkrasına göre hizmete kısmi süreli devam cezası tatil günleri dışında yerine getirilir."
+  },
+  {
+    "soru": "Silahlı Kuvvetlerden ayırma cezasına ilişkin olarak aşağıdakilerden hangisi yanlıştır?",
+    "siklar": {
+      "A": "General ve amiraller hakkında Milli Savunma Bakanlığı yüksek disiplin kurulu tarafından verilir ve Cumhurbaşkanının onayı ile yerine getirilir.",
+      "B": "Milli Savunma Bakanlığı ve kuvvet komutanlıklarında oluşturulacak yüksek disiplin kurulları tarafından verilir.",
+      "C": "Seferberlik ve savaş hâlleri haricinde Türk Silahlı Kuvvetlerinde herhangi bir şekilde görev alamazlar.",
+      "D": "Bu cezayı alan yedek subaylar ve yedek astsubaylar kalan askerlik hizmetlerini er rütbesi ile tamamlarlar.",
+      "E": "Yüksek disiplin kurullarında kararlar oy birliği ile alınır."
+    },
+    "dogru_cevap": "E",
+    "aciklama": "Kanunun 13. maddesinin dördüncü fıkrasına göre yüksek disiplin kurullarında kararlar oy çokluğu ile alınır, oy birliği şartı aranmaz."
+  },
+  {
+    "soru": "Usulüne uygun olarak verilmiş olan bir emir üzerine emrin uygun olmadığı, yanlış verildiği, yapılamayacağı şekillerde amirini alenen eleştirmek veya amire karşı itirazda bulunmak hangi disiplin cezasını gerektirir?",
+    "siklar": {
+      "A": "Kınama",
+      "B": "Uyarma",
+      "C": "Aylıktan kesme",
+      "D": "Hizmete kısmi süreli devam",
+      "E": "Hizmet yerini terk etmeme"
+    },
+    "dogru_cevap": "B",
+    "aciklama": "Kanunun 15. maddesinin birinci fıkrasının (a) bendine göre 'Emri mütalaa etmek' uyarma cezasını gerektiren disiplinsizlikler arasındadır."
+  },
+  {
+    "soru": "Kıtasından veya görev yerinden yirmi dört saati geçmeyecek şekilde kaçmak veya kabul edilebilir bir mazereti olmaksızın mesaiye bir tam mesai günü gelmemek hangi disiplin cezasını gerektirir?",
+    "siklar": {
+      "A": "Uyarma",
+      "B": "Kınama",
+      "C": "Hizmete kısmi süreli devam",
+      "D": "Aylıktan kesme",
+      "E": "Hizmet yerini terk etmeme"
+    },
+    "dogru_cevap": "C",
+    "aciklama": "Kanunun 17. maddesinin birinci fıkrasının (b) bendine göre 'Görev yerini izinsiz terk etmek' hizmete kısmi süreli devam cezasını gerektirir."
+  },
+  {
+    "soru": "Resmî üniforma ile genelev, kumarhane, meyhane, bar ve benzeri yerler ile girilmesi garnizon komutanlıklarınca yasaklanmış diğer yerlere girmek hangi disiplin cezasını gerektirir?",
+    "siklar": {
+      "A": "Uyarma",
+      "B": "Kınama",
+      "C": "Hizmete kısmi süreli devam",
+      "D": "Aylıktan kesme",
+      "E": "Hizmet yerini terk etmeme"
+    },
+    "dogru_cevap": "D",
+    "aciklama": "Kanunun 18. maddesinin birinci fıkrasının (e) bendine göre yasak edilen yerlere girmek aylıktan kesme cezasını gerektiren disiplinsizliklerdendir."
+  },
+  {
+    "soru": "Geçici olarak görevden uzaklaştırma tedbiriyle ilgili olarak aşağıdakilerden hangisi doğrudur?",
+    "siklar": {
+      "A": "Görevden uzaklaştırma kararı en çok beş iş gününe kadar verilebilir.",
+      "B": "Görevden uzaklaştırma kararı doğrudan disiplin amiri konumundaki asgari tugay ve eşiti ile daha üst seviyedeki birlik, karargâh veya kurum amirleri tarafından on beş iş gününe kadar verilebilir.",
+      "C": "Görevden ayrı kalınan süre hizmetten sayılmaz.",
+      "D": "Görevden uzaklaştırılan personel emir verebilir.",
+      "E": "Bu süre ilgili bakanın onayı olmasa dahi en fazla iki yıla çıkarılabilir."
+    },
+    "dogru_cevap": "B",
+    "aciklama": "Kanunun 29. maddesinin ikinci fıkrasına göre görevden uzaklaştırma kararı en çok on beş iş gününe kadar verilebilir ve bu yetki asgari tugay ve eşiti ile daha üst seviyedeki birlik, karargâh veya kurum amirlerindedir."
+  },
+  {
+    "soru": "Disiplin kurulu tahkikat sonucunda aşağıdakilerden hangisini veremez?",
+    "siklar": {
+      "A": "Disiplin cezası verilmesine yer olmadığına karar",
+      "B": "Disiplin cezası verilmesine karar",
+      "C": "Kurulun yetkisizliğine karar",
+      "D": "Doğrudan Silahlı Kuvvetlerden ayırma cezası",
+      "E": "Fiilin disiplin kurulunun görev alanına giren başka bir disiplinsizlik teşkil etmesi durumunda buna uygun ceza tayini"
+    },
+    "dogru_cevap": "D",
+    "aciklama": "Kanunun 38. maddesine göre disiplin kurulları disiplin cezası verilmesine yer olmadığı, disiplin cezası verilmesi veya yetkisizlik kararı verebilir; Silahlı Kuvvetlerden ayırma cezası yüksek disiplin kurullarının yetkisindedir."
+  },
+  {
+    "soru": "Disiplin amirleri tarafından verilen disiplin cezalarına karşı cezanın tebliğ edilmesinden itibaren kaç iş günü içinde itiraz edilebilir?",
+    "siklar": {
+      "A": "Bir iş günü",
+      "B": "İki iş günü",
+      "C": "Üç iş günü",
+      "D": "Beş iş günü",
+      "E": "Yedi iş günü"
+    },
+    "dogru_cevap": "B",
+    "aciklama": "Kanunun 41. maddesinin birinci fıkrasına göre disiplin amirleri tarafından verilen disiplin cezalarına karşı, cezanın tebliğ edilmesinden itibaren iki iş günü içinde itiraz edilebilir."
+  }
+]

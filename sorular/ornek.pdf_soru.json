@@ -1,0 +1,170 @@
+[
+  {
+    "soru": "Türk Silahlı Kuvvetleri İç Hizmet Kanunu'na göre 'Askerlik' teriminin tanımı aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Vatanı korumak ve kollamakla yükümlü silahlı devlet kuvvetidir.",
+      "B": "Harp sanatını öğrenmek ve yapmak mükellefiyetidir.",
+      "C": "Silahlı Kuvvetlere intisap eden ve resmi bir kıyafet taşıyan şahıslardır.",
+      "D": "Kanunlar ve nizamlar çerçevesinde amirin verdiği emirleri yerine getirmektir.",
+      "E": "Askerlik mükellefiyeti altına giren erbaş ve erlerin tümüyle teşkil ettiği yapıdır."
+    },
+    "dogru_cevap": "B",
+    "aciklama": "Kanunun 2 nci maddesinde askerlik; 'Harp sanatını öğrenmek ve yapmak mükellefiyetidir' şeklinde tanımlanmıştır."
+  },
+  {
+    "soru": "Türk Silahlı Kuvvetleri İç Hizmet Kanunu'na göre kıta, karargah ve kurumlarda günde kaç defa yoklama yapılır ve bunlar hangi vakitlerdedir?",
+    "siklar": {
+      "A": "Günde iki defa; sabah ve akşam",
+      "B": "Günde iki defa; öğle ve akşam",
+      "C": "Günde üç defa; sabah, öğle ve akşam",
+      "D": "Günde üç defa; sabah, akşam ve gece",
+      "E": "Günde dört defa; sabah, öğle, akşam ve gece"
+    },
+    "dogru_cevap": "D",
+    "aciklama": "Kanunun 55 inci maddesine göre insan ve hayvan mevcutlarını anlamak amacıyla kıta, karargah ve kurumlarda biri sabah, diğeri akşam, üçüncüsü de gece olmak üzere günde üç defa yoklama yapılır."
+  },
+  {
+    "soru": "Astın vazifeleri ile ilgili olarak aşağıdakilerden hangisi doğrudur?",
+    "siklar": {
+      "A": "Ast, aldığı emri vaktinde yapar ve değiştiremez, haddini aşamaz.",
+      "B": "İcradan doğacak sorumluluklar emri uygulayan asta aittir.",
+      "C": "Ast, sadece kanunlarda gösterilen hallerde üstlerine mutlak itaate mecburdur.",
+      "D": "Astlar, emir veren amirlerin rütbesine bakılmaksızın emirleri değiştirebilir.",
+      "E": "İtaat hissiyatını zedeleyen söz ve yazılar cezai müeyyide gerektirmez."
+    },
+    "dogru_cevap": "A",
+    "aciklama": "Kanunun 14 üncü maddesine göre ast, muayyen olan vazifeleri ve aldığı emri vaktinde yapar, değiştiremez, haddini aşamaz. İcradan doğacak sorumluluklar ise emri verene aittir."
+  },
+  {
+    "soru": "Kanuna göre, emirlerin ast tarafından değiştirilebileceği istisnai haller arasında aşağıdakilerden hangisi yer almaz?",
+    "siklar": {
+      "A": "Ahval ve şeraitin emri yapılamayacak bir hale koymuş olması",
+      "B": "Emir verilirken meçhul kalmış sebeplerin meydana çıkması",
+      "C": "Emrin yapılması büyük bir tehlikeyi veya ağır bir zararı mucip olacak olması",
+      "D": "Astın, amirin o anki tutumunu beğenmemesi veya daha iyi bir taktik bulması",
+      "E": "Bütün bu haller karşısında amirden yeni bir emir alınmasına hal ve zamanın müsait olmaması"
+    },
+    "dogru_cevap": "D",
+    "aciklama": "Kanunun 20 nci maddesinde emrin değiştirilebileceği haller sayılmıştır; astın kişisel beğenisi veya taktik tercihi bu gerekçeler arasında yer almaz."
+  },
+  {
+    "soru": "Resmi ve şahsi işlerinden dolayı müracaat etmek isteyen bir askerin başvurusuyla ilgili olarak kanunda belirtilen azami süre nedir?",
+    "siklar": {
+      "A": "15 günü geçemez",
+      "B": "Bir ayı geçemez",
+      "C": "45 günü geçemez",
+      "D": "İki ayı geçemez",
+      "E": "10 günü geçemez"
+    },
+    "dogru_cevap": "B",
+    "aciklama": "Kanunun 25 inci maddesine göre müracaatlar takip ve tahkik edilerek bir karara bağlanır ve neticesi hiçbir halde bir ayı geçememek kaydıyla bildirilir."
+  },
+  {
+    "soru": "Silahlı Kuvvetler mensuplarının kıyafetleri ile ilgili olarak aşağıdakilerden hangisi doğrudur?",
+    "siklar": {
+      "A": "Barlar, genelevler, meyhaneler ile benzeri yerlere askerler üniforma ile girebilirler.",
+      "B": "Hizmet esnasında sivil elbise giymek her askerin kendi inisiyatifindedir.",
+      "C": "Favori, biş, sakal ve bıyık bırakmak serbesttir.",
+      "D": "Her asker üniformasının şeref ve haysiyetini korumaya mecburdur.",
+      "E": "Üniformanın şekilleri Genelkurmay Başkanlığınca tespit olunur."
+    },
+    "dogru_cevap": "D",
+    "aciklama": "Kanunun 34 üncü maddesine göre her asker üniformasının şeref ve haysiyetini korumaya mecburdur. (Not: Üniformanın şekli Milli Savunma Bakanlığınca tespit olunur, barlar vb. yerlere üniforma ile girilemez, sakal bıyık bırakılamaz)."
+  },
+  {
+    "soru": "Aşağıdakilerden hangisi Silahlı Kuvvetlerin vazifelerinden biri olarak kanunda yer almaz?",
+    "siklar": {
+      "A": "Yurt dışından gelecek tehdit ve tehlikelere karşı Türk vatanını savunmak",
+      "B": "Caydırıcılık sağlayacak şekilde askerî gücün muhafazasını ve güçlendirilmesini sağlamak",
+      "C": "Türkiye Büyük Millet Meclisi kararıyla yurt dışında verilen görevleri yapmak",
+      "D": "Ülke içindeki tüm ekonomik ve sınai faaliyetleri doğrudan denetlemek",
+      "E": "Uluslararası barışın sağlanmasına yardımcı olmak"
+    },
+    "dogru_cevap": "D",
+    "aciklama": "Kanunun 35 inci maddesinde Silahlı Kuvvetlerin vazifeleri sayılmıştır; ülke içindeki ekonomik faaliyetlerin denetlenmesi bu maddede yer almaz."
+  },
+  {
+    "soru": "İç Hizmet Kanunu'nun 37 nci maddesinde yer alan askerlik andında aşağıdaki kavramlardan hangisi geçmez?",
+    "siklar": {
+      "A": "Cumhuriyet",
+      "B": "Vatan",
+      "C": "Demokrasi",
+      "D": "Türk Sancağı",
+      "E": "Vazife"
+    },
+    "dogru_cevap": "C",
+    "aciklama": "Madde 37'deki and metninde 'Demokrasi' kelimesi geçmemektedir; metinde vatan, cumhuriyet, vazife ve Türk Sancağı ifadeleri yer almaktadır."
+  },
+  {
+    "soru": "Karakol, karakol nöbetçisi, devriye, nakliyat muhafazası hizmetlerinde veya asayişi temin için görevlendirilen askerlerin silah kullanma tarzıyla ilgili olarak aşağıdakilerden hangisi doğrudur?",
+    "siklar": {
+      "A": "Doğrudan hedef gözetilmeksizin ateş edilir.",
+      "B": "Önce havaya ihtar ateşi yapılır, sonra ayağa ateş edilir, tehdit sürerse hedef gözetilmeksizin ateş edilir.",
+      "C": "İlk olarak her durumda doğrudan ateşli silahların dipçik ve kabzaları kullanılır.",
+      "D": "Ateş etmek her zaman ilk başvurulacak yöntemdir.",
+      "E": "Ateş etmek için mutlaka üst komutanın yazılı emri aranır, aksi halde silah kullanılamaz."
+    },
+    "dogru_cevap": "B",
+    "aciklama": "Kanunun 87 nci maddesi III numaralı bendine göre önce havaya ihtar ateşi yapılır, sonra ayağa doğru ateş edilir, mukavemet devam ederse hedef gözetilmeksizin ateş edilir."
+  },
+  {
+    "soru": "Kanunun 92 nci maddesine göre, subay ve askeri memurlarla astsubaylar hakkındaki askeri inzibat vazifeleri kimler tarafından yapılabilir?",
+    "siklar": {
+      "A": "Herhangi bir erbaş veya er tarafından",
+      "B": "Yalnızca sivil polis memurları tarafından",
+      "C": "Ancak üst veya kendi rütbelerindeki inzibat subay ve astsubayları tarafından",
+      "D": "Kıta komutanının görevlendireceği en yakın er tarafından",
+      "E": "Sadece garnizon komutanının bizzat kendisi tarafından"
+    },
+    "dogru_cevap": "C",
+    "aciklama": "Kanunun 92 nci maddesi (c) fıkrasına göre subay, askeri memur ve astsubaylar hakkında askeri inzibat vazifeleri ancak üst veya kendi rütbelerindeki inzibat subay ve astsubayları tarafından yapılabilir."
+  },
+  {
+    "soru": "Orduevleri, askeri gazinolar ve kışla gazinolarının hukuki vasfı kanunun 100 üncü maddesinde nasıl tanımlanmıştır?",
+    "siklar": {
+      "A": "Yalnızca sivil sosyal tesisler olarak",
+      "B": "Özel mülkiyete tabi ticari işletmeler olarak",
+      "C": "Askeri bina olup askeri mahal vasıf ve mahiyetini haiz yerler olarak",
+      "D": "Genel bütçeye tabi olmayan dernek binaları olarak",
+      "E": "Yalnızca konaklama amaçlı sivil misafirhaneler olarak"
+    },
+    "dogru_cevap": "C",
+    "aciklama": "Kanunun 100 üncü maddesine göre orduevleri, askeri gazinolar ve kışla gazinoları askeri bina olup askeri mahal vasıf ve mahiyetini haizdir."
+  },
+  {
+    "soru": "Askeri öğrencilerin statüsü ve haklarıyla ilgili olarak aşağıdakilerden hangisi yanlıştır?",
+    "siklar": {
+      "A": "Askeri öğrenciler subaylara karşı ast durumundadır.",
+      "B": "Askeri öğrenciler, Askeri Ceza Kanunu uygulaması bakımından askerlik yükümlülüğü altına girmiş sayılır.",
+      "C": "Askeri öğrencilerin kendi aralarında astlık ve üstlük ilişkileri tam olarak subaylardaki gibi hiyerarşiktir.",
+      "D": "Askeri öğrenciler sağlık işleri ile ilgili hükümlerden emsali sivil talebeler gibi değil, kendi mevzuatlarına göre yararlanır.",
+      "E": "Nöbet hizmetlerine kanunda gösterilen hükümler dahilinde sokulabilirler."
+    },
+    "dogru_cevap": "C",
+    "aciklama": "Kanunun 113 üncü maddesi (b) fıkrasına göre askeri öğrencilerin, belirtilen hallerin dışında gerek kendi aralarında gerekse erbaş ve erlere karşı astlık ve üstlük ilişkileri yoktur (bütün askeri öğrenciler subaylara karşı ast durumundadır)."
+  },
+  {
+    "soru": "Silahlı Kuvvetlerde çalışan sivil personelin amir ve üst ilişkileri bakımından tabi olduğu kural aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Sivil personel hiçbir suretle askeri amirlere emir veremez ve onlara tabi değildir.",
+      "B": "Bütün sivil personel emrinde çalıştıkları askeri amirlere karşı ast durumunda olup kanunun 14 üncü maddesinin asta tahmil ettiği vazifeleri aynen yapmaya mecburdurlar.",
+      "C": "Sivil personel sadece sivil amirlerden emir alabilir.",
+      "D": "Sivil personel askeri disiplin kurallarına ve nöbet hizmetlerine hiçbir şekilde tabi tutulamaz.",
+      "E": "Sivil memurlar rütbe bakımından subaylara eşittir."
+    },
+    "dogru_cevap": "B",
+    "aciklama": "Kanunun 115 inci maddesi (b) fıkrasına göre bütün sivil personel emrinde çalıştıkları askeri amirlere karşı ast durumunda olup 14 üncü maddenin asta yüklediği vazifeleri aynen yapmaya mecburdurlar."
+  },
+  {
+    "soru": "Kanunun 106 ncı maddesine göre, TSK tarafından kuruluş amaçlarına göre işletilen orduevi, askeri gazino, kışla gazinosu, vardiya yatakhanesi ve askeri kantinler hangi vergiden muaftır?",
+    "siklar": {
+      "A": "Kurumlar Vergisi",
+      "B": "Gelir Vergisi",
+      "C": "Katma Değer Vergisi",
+      "D": "Özel Tüketim Vergisi",
+      "E": "Motorlu Taşıtlar Vergisi"
+    },
+    "dogru_cevap": "A",
+    "aciklama": "Kanunun 106 ncı maddesine göre bu Kanun kapsamında TSK tarafından işletilen orduevleri ve benzeri tesisler kurumlar vergisinden muaftır (Gelir Vergisi Kanunu ve Kurumlar Vergisi Kanunu uyarınca yapılacak vergi kesintileri hariç)."
+  }
+]

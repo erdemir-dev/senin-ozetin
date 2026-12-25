@@ -1,0 +1,15 @@
+# Kişisel sınav verileri
+sonuclar.csv
+yanlislar_havuzu.json
+
+# Gizli anahtarlar (v2.0'da API key buraya gelecek)
+.env
+
+# Python geçici dosyaları ve sanal ortam
+__pycache__/
+*.pyc
+venv/
+.venv/
+# Yerel dokümanlar ve üretilen çıktılar
+pdfler/
+ozetler/
